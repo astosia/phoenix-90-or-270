@@ -1,0 +1,163 @@
+{
+    "author": "astosia",
+    "dependencies": {
+        "@rebble/clay": "^1.0.8",
+        "pebble-fctx": "^1.6.5",
+        "pebble-fctx-compiler": "^1.2.2"
+    },
+    "keywords": [],
+    "name": "phoenix-rotated",
+    "pebble": {
+        "capabilities": [
+            "location",
+            "configurable",
+            "health"
+        ],
+        "displayName": "Phoenix Rotated",
+        "enableMultiJS": true,
+        "messageKeys": [
+            "Back1Color",
+            "Back1ColorN",
+            "Back2Color",
+            "Back2ColorN",
+            "Text1Color",
+            "Text1ColorN",
+            "Text2Color",
+            "Text2ColorN",
+            "FrameColor",
+            "FrameColorN",
+            "WeatherCond",
+            "WeatherTemp",
+            "HourSunrise",
+            "HourSunset",
+            "NameLocation",
+            "UpSlider",
+            "NightTheme",
+            "APIKEY_User",
+            "WeatherUnit",
+            "WeatherProv",
+            "HourColor",
+            "HourColorN",
+            "MinColor",
+            "MinColorN",
+            "WeatherWind",
+            "bluetoothvibe",
+            "WEATHER_SUNSET_KEY",
+            "WEATHER_SUNSET_KEY_12H",
+            "Text3Color",
+            "Text3ColorN",
+            "IconNow",
+            "IconFore",
+            "TempFore",
+            "WindFore",
+            "TempForeLow",
+            "Text4Color",
+            "Text4ColorN",
+            "WindIconNow",
+            "WindIconAve",
+            "Text5Color",
+            "Text5ColorN",
+            "WindUnit",
+            "RightLeft",
+            "WEATHER_SUNRISE_KEY",
+            "WEATHER_SUNRISE_KEY_12H",
+            "Rotation",
+            "AddZero12h",
+            "RemoveZero24h",
+            "HealthOff",
+            "Weathertime",
+            "UseWeather"
+        ],
+        "projectType": "native",
+        "resources": {
+            "media": [
+                {
+                    "file": "data/STEELFISH BIG",
+                    "name": "FONT_STEELFISH",
+                    "targetPlatforms": null,
+                    "type": "raw"
+                },
+                {
+                    "file": "fonts/weathericons-regular-webfont.ttf",
+                    "name": "FONT_WEATHERICONS_12",
+                    "targetPlatforms": [
+                        "aplite",
+                        "basalt",
+                        "chalk",
+                        "diorite",
+                        "flint"
+                    ],
+                    "type": "font"
+                },
+                {
+                    "file": "fonts/weathericons-regular-webfont.ttf",
+                    "name": "FONT_WEATHERICONS_18",
+                    "targetPlatforms": [
+                        "aplite",
+                        "basalt",
+                        "chalk",
+                        "diorite",
+                        "flint"
+                    ],
+                    "type": "font"
+                },
+                {
+                    "characterRegex": "[z]",
+                    "file": "fonts/dripicons-v2.ttf",
+                    "name": "FONT_DRIPICONS_16",
+                    "targetPlatforms": [
+                        "aplite",
+                        "basalt",
+                        "chalk",
+                        "diorite",
+                        "flint"
+                    ],
+                    "type": "font"
+                },
+                {
+                    "file": "fonts/weathericons-regular-webfont.ttf",
+                    "name": "FONT_WEATHERICONS_18",
+                    "targetPlatforms": [
+                        "emery",
+                        "gabbro"
+                    ],
+                    "type": "font"
+                },
+                {
+                    "file": "fonts/weathericons-regular-webfont.ttf",
+                    "name": "FONT_WEATHERICONS_26",
+                    "targetPlatforms": [
+                        "emery",
+                        "gabbro"
+                    ],
+                    "type": "font"
+                },
+                {
+                    "characterRegex": "[z]",
+                    "file": "fonts/dripicons-v2.ttf",
+                    "name": "FONT_DRIPICONS_24",
+                    "targetPlatforms": [
+                        "emery",
+                        "gabbro"
+                    ],
+                    "type": "font"
+                }
+            ]
+        },
+        "sdkVersion": "3",
+        "targetPlatforms": [
+            "aplite",
+            "basalt",
+            "chalk",
+            "diorite",
+            "flint",
+            "emery",
+            "gabbro"
+        ],
+        "uuid": "ec5ab207-4e09-4eb5-932d-96502dc90953",
+        "watchapp": {
+            "watchface": true
+        }
+    },
+    "version": "4.0.0"
+}
